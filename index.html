@@ -77,7 +77,7 @@ header .pill{margin-top:0;background:var(--ink);border-color:var(--ink);color:#f
 .photos .v span{border-radius:0}.photos{display:grid;gap:clamp(8px,1vw,14px)}
 .p5{grid-template-columns:repeat(5,minmax(0,1fr))}.p4{grid-template-columns:repeat(4,minmax(0,1fr))}.p4 .v:nth-child(-n+2){grid-column:span 2}
 .names{display:flex;flex-wrap:wrap;gap:4px 1.1em;margin-top:clamp(28px,4vw,48px);font-size:clamp(22px,2.7vw,38px);font-weight:400;line-height:1.35;letter-spacing:-.02em}
-.logos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:clamp(28px,4vw,56px);border:solid #0002;border-width:1px 0 0 1px}
+.logos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(28px,4vw,56px);border:solid #0002;border-width:1px 0 0 1px}
 .logos div{display:grid;place-items:center;height:clamp(96px,11vw,150px);border:solid #0002;border-width:0 1px 1px 0}
 .logos img{width:auto;height:auto;max-width:64%;max-height:46%}.logos .inv{filter:brightness(0)}.logos .big{max-height:62%}
 .more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(20px,3vw,48px);margin-top:clamp(28px,4vw,56px)}
@@ -95,7 +95,7 @@ dialog::backdrop{background:#000d}
 .what,.areas,.apps,.more,footer .in{grid-template-columns:minmax(0,1fr)}.areas li{padding:16px 0 20px}.lists{padding-left:0}.inset{padding-left:0}
 .tall{grid-template-columns:repeat(2,minmax(0,1fr))}.tall .head{grid-column:1/-1}
 .row{flex-wrap:wrap}.row .full{flex:1 0 100%}.row>*{flex-basis:30%}
-.logos{grid-template-columns:repeat(3,minmax(0,1fr))}.p5,.p4{grid-template-columns:repeat(2,minmax(0,1fr))}footer .in{min-height:0}
+.logos{grid-template-columns:repeat(2,minmax(0,1fr))}.p5,.p4{grid-template-columns:repeat(2,minmax(0,1fr))}footer .in{min-height:0}
 nav{gap:0 14px;font-size:15px}h1{font-size:23.5vw;padding:10px 0 20px}
 header{padding-bottom:28px}header img{width:min(100% - 32px,460px)}
 .side.a{position:relative;left:auto;top:auto;width:min(100% - 32px,460px);margin:14px auto 0;text-align:center}.side.b{display:none}
@@ -117,50 +117,47 @@ header{padding-bottom:28px}header img{width:min(100% - 32px,460px)}
 <section class="reel" aria-label="Showreel"><video id="hero" poster="media/reel-wide.jpg" muted loop playsinline aria-label="Showreel of Faith Manas's work"></video><div class="ctl"><button id="sound" type="button">Sound on</button><button id="pause" type="button">Play</button></div></section>
 <section id="results"><div class="in"><h2>Real results</h2>
 <div class="wins"><div>
-  <div class="win" data-set="wins1"><div><span class="num" data-n="433" data-s="K+">433K+</span><h3>Views on one video</h3><p>Philips head massager comb. I modelled the product and produced the content.<br><a href="https://www.tiktok.com/@philipsmassageph/video/7374333228183833874">Watch on TikTok</a></p></div></div>
-  <div class="win solo"><div><span class="num" data-n="24" data-s="K+">24K+</span><h3>Followers for Philips Massage</h3><p>The TikTok page grew from about 7K followers in just a year.</p>
+  <div class="win" data-set="wins1"><div><span class="num" data-n="433" data-s="K+">433K+</span><h3>Views on one video</h3><p>Philips massager comb. Modelled and produced by me.<br><a href="https://www.tiktok.com/@philipsmassageph/video/7374333228183833874">Watch on TikTok</a></p></div></div>
+  <div class="win solo"><div><span class="num" data-n="24" data-s="K+">24K+</span><h3>Followers for Philips Massage</h3>
     <div class="grow"><div>Before<i style="width:28.5%"></i><b>7K</b></div><div>A year later<i style="width:100%"></i><b>24K+</b></div></div></div></div>
 </div><div>
-  <div class="win" data-set="wins2"><div><span class="num" data-n="327" data-s="K+">327K+</span><h3>Views on one animation</h3><p>Solo Hour Christmas sale. I made the promotional animation.<br><a href="https://www.tiktok.com/@solohourph/video/7721701234716986631">Watch on TikTok</a></p></div></div>
-  <div class="win solo"><div><span class="num" data-n="200" data-s="K+">200K+</span><h3>Monthly GMV for Joybos</h3><p>Sales every month at the page's peak, while I was handling it.</p></div></div>
+  <div class="win" data-set="wins2"><div><span class="num" data-n="327" data-s="K+">327K+</span><h3>Views on one animation</h3><p>Solo Hour promo, animated by me.<br><a href="https://www.tiktok.com/@solohourph/video/7721701234716986631">Watch on TikTok</a></p></div></div>
+  <div class="win solo"><div><span class="num" data-n="200" data-s="K+">200K+</span><h3>Monthly GMV for Joybos</h3><p>At its peak, while I handled the page.</p></div></div>
 </div></div>
-<p class="asof">TikTok views and current followers checked on 31 December 2026.</p></div></section>
+<p class="asof">TikTok figures checked 31 December 2026.</p></div></section>
 <section class="g"><div class="in what">
   <h2>What I do</h2>
-  <div>  <p class="lead">I film it, edit it, or build it with AI. Then I lead the team that keeps it coming.</p>
-  <p>I'm a content creator, video editor and team leader. I make TikTok videos, promos and LED wall visuals, and AI videos that show off products without a full shoot.</p>
-  <p>I also support brands with content strategy, feedback and analytics, and photograph corporate events on the side.</p></div>
+  <div><p class="lead">I film, edit and create videos with AI, and lead the team behind them.</p></div>
 </div>
 <div class="in do">
-  <a href="#videography"><video src="media/do-film.mp4" poster="media/do-film.jpg" muted playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video><h3>I film</h3><p>Pageants, lifestyle and brand shoots</p></a>
-  <a href="#promos"><video src="media/do-edit.mp4" poster="media/do-edit.jpg" muted playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video><h3>I edit</h3><p>TikToks, sale promos and event screens</p></a>
-  <a href="#ai"><video src="media/do-ai.mp4" poster="media/do-ai.jpg" muted playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video><h3>I create with AI</h3><p>Product videos made from AI-generated footage</p></a>
+  <a href="#videography"><video src="media/do-film.mp4" poster="media/do-film.jpg" muted playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video><h3>I film</h3><p>Pageants, lifestyle, brands</p></a>
+  <a href="#promos"><video src="media/do-edit.mp4" poster="media/do-edit.jpg" muted playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video><h3>I edit</h3><p>TikToks, promos, event screens</p></a>
+  <a href="#ai"><video src="media/do-ai.mp4" poster="media/do-ai.jpg" muted playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video><h3>I create with AI</h3><p>Product videos</p></a>
 </div></section>
 <section class="g" id="work" style="padding-top:0"><div class="in">
   <div class="what"><h2>Video editor and team leader</h2><div>
-  <p class="lead">I plan, produce, film and edit short-form videos for TikTok and other social media platforms, while running the daily operations of the video editing team.</p>
-  <p>I lead task assignments, monthly KPIs, coaching and training, and work with brand managers and other departments so content goes out on time. I also manage brand accounts, analyze video performance and GMV, and plan content strategy and production.</p></div></div>
-  <h3 class="sub">My areas of work include:</h3>
-  <ul class="areas"><li><b>Team management and daily operations</b>Overseeing the team's daily workflow, assigning tasks, meeting deadlines and solving workflow issues</li><li><b>Monthly KPI reports and performance reviews</b>Compiling video KPIs, GMV, posting consistency, attendance and KPI scores for each editor, with monthly one-on-one reviews and coaching</li><li><b>Cross-team coordination</b>Working with brand managers, supervisors, the LIVE team, HR and other departments, and requesting the resources the team needs</li><li><b>Brand management and performance analysis</b>Managing assigned brand accounts, analyzing my own video KPIs and GMV, improving content based on trends, and planning the next month’s content strategy and schedule</li><li><b>Social media management</b>Planning, scheduling and publishing content for brand accounts, and tracking how each one performs</li><li><b>Directing</b>Directing my own videos, from the concept and shot list to guiding talent on set</li><li><b>Video production</b>Planning, filming, editing and publishing short-form videos for assigned brands on a consistent posting schedule</li><li><b>Forms and data tracking</b>Building tracking sheets, planning forms, KPI reports and production schedules</li><li><b>Recruitment and training</b>Interviewing applicants, evaluating editing tests, onboarding new hires and mentoring the team</li><li><b>Outside shoots</b>Organizing Airbnb shoots, managing budget, logistics, equipment and props, and leading the team on set</li><li><b>Brainstorming and creative support</b>Helping editors with content ideas, reviewing concepts and giving creative guidance</li><li><b>TikTok tools</b>Familiar with OBS for TikTok LIVE, TikTok Studio and TikTok Shop</li></ul>
+  <p class="lead">I run a video team’s daily work, from planning and shoots to KPIs and coaching.</p></div></div>
+  <h3 class="sub">My areas of work</h3>
+  <ul class="areas"><li><b>Team management</b>Daily workflow, tasks and deadlines</li><li><b>KPI reports</b>Monthly reviews and coaching</li><li><b>Cross-team coordination</b>Brand managers, LIVE team and HR</li><li><b>Brand management</b>Accounts, GMV and content strategy</li><li><b>Social media management</b>Planning, posting and tracking</li><li><b>Directing</b>From concept to guiding talent</li><li><b>Video production</b>Short-form videos, start to finish</li><li><b>Data tracking</b>Trackers, forms and schedules</li><li><b>Recruitment and training</b>Hiring, onboarding and mentoring</li><li><b>Outside shoots</b>Budget, logistics and equipment</li><li><b>Creative support</b>Ideas and feedback for editors</li><li><b>TikTok tools</b>OBS, TikTok Studio and TikTok Shop</li></ul>
 </div></section>
 <section class="g" style="padding-top:0"><div class="in lists">
-  <div><h3>I create:</h3><ul class="arrows"><li>TikTok content</li><li>AI videos</li><li>Videography</li><li>Lifestyle videos</li><li>Promotional videos</li><li>LED wall backdrops</li><li>Livestream backgrounds and graphics</li><li>Event photography</li></ul></div>
-  <div><h3>I'm experienced in:</h3><ul class="arrows"><li><div><b>Editing</b>Videos, photos and graphics</div></li><li><div><b>Team management</b>Tracking video performance, KPIs and GMV. Leading, training and coaching editors</div></li><li><div><b>Production management</b>Planning and running shoots</div></li><li><div><b>Livestream</b>Operating OBS, with live backgrounds and graphics</div></li><li><div><b>Analytics and brand growth</b>Reviewing video statistics every month and aligning content with each brand's growth</div></li></ul></div>
+  <div><h3>I create</h3><ul class="arrows"><li>TikTok content</li><li>AI videos</li><li>Videography</li><li>Lifestyle videos</li><li>Promotional videos</li><li>LED wall backdrops</li><li>Livestream graphics</li><li>Event photography</li></ul></div>
+  <div><h3>I'm experienced in</h3><ul class="arrows"><li>Video, photo and graphics editing</li><li>Team leadership and coaching</li><li>Production management</li><li>Livestream operation with OBS</li><li>Analytics and brand growth</li></ul></div>
 </div>
 <div class="in kit"><h2>My toolkit</h2><div class="apps">
   <div><h3>Video editing</h3><ul><li>Adobe Premiere Pro</li><li>CapCut</li></ul></div>
-  <div><h3>Photo and graphics editing</h3><ul><li>Adobe Photoshop</li><li>Canva</li><li>Lightroom CC</li></ul></div>
+  <div><h3>Photo and graphics</h3><ul><li>Adobe Photoshop</li><li>Canva</li><li>Lightroom CC</li></ul></div>
   <div><h3>AI apps</h3><ul><li>Claude</li><li>Higgsfield</li><li>Dreamina</li><li>ChatGPT</li><li>ElevenLabs</li></ul></div>
   <div><h3>TikTok and livestream</h3><ul><li>OBS for TikTok LIVE</li><li>TikTok Studio</li><li>TikTok Shop</li><li>TikTok Shop analytics</li></ul></div>
 </div></div></section>
 
-<section id="tiktok"><div class="in"><div class="tall" data-set="tiktok"><div class="head"><h2>TikTok content</h2><p>Product videos I made for Philips massagers.</p></div></div></div></section>
-<section id="ai" style="padding-top:0"><div class="in"><div class="head"><h2>AI videos</h2><p>Product videos I made with AI-generated footage.</p></div><div class="tall" data-set="ads"></div></div></section>
-<section class="g"><div class="in"><div class="head"><h2>My own vlogs</h2><p>Travel content from Taiwan for my TikTok, @faithmanas.</p></div><div class="row inset" data-set="vlogs"></div></div></section>
+<section id="tiktok"><div class="in"><div class="tall" data-set="tiktok"><div class="head"><h2>TikTok content</h2><p>For Philips massagers</p></div></div></div></section>
+<section id="ai" style="padding-top:0"><div class="in"><div class="head"><h2>AI videos</h2><p>Product videos</p></div><div class="tall" data-set="ads"></div></div></section>
+<section class="g"><div class="in"><div class="head"><h2>My own vlogs</h2><p>Taiwan, for @faithmanas</p></div><div class="row inset" data-set="vlogs"></div></div></section>
 <section id="videography"><div class="in"><div class="head"><h2>Videography</h2><p>Mutya ng Antipolo</p></div><div class="row" data-set="mutya"></div></div></section>
 <section class="g" id="lifestyle"><div class="in"><div class="head"><h2>Lifestyle</h2></div><div class="row inset" data-set="life"></div></div></section>
-<section id="promos"><div class="in"><div class="tall" data-set="promos"><div class="head wide2"><h2>Promo videos</h2><p>Sale campaigns for Philips, from 7.7 to 12.12.</p></div></div></div></section>
-<section class="g" id="led"><div class="in"><div class="head"><h2>LED wall backdrops</h2><p>Screen visuals for live events.</p></div><div class="row" data-set="led1"></div><div class="row" data-set="led2"></div></div></section>
+<section id="promos"><div class="in"><div class="tall" data-set="promos"><div class="head wide2"><h2>Promo videos</h2><p>Philips sales, 7.7 to 12.12</p></div></div></div></section>
+<section class="g" id="led"><div class="in"><div class="head"><h2>LED wall backdrops</h2><p>For live events</p></div><div class="row" data-set="led1"></div><div class="row" data-set="led2"></div></div></section>
 <section id="photos"><div class="in"><div class="head"><h2>Event photography</h2><p>Philippine Food Expo 2026</p></div><div class="photos p5" data-set="food"></div></div></section>
 <section style="padding-top:0"><div class="in"><div class="head"><p>Noel Bazaar 2026</p></div><div class="photos p4" style="margin-top:20px" data-set="noel"></div></div></section>
 
@@ -170,7 +167,7 @@ header{padding-bottom:28px}header img{width:min(100% - 32px,460px)}
 </main>
 <footer class="g" id="contact"><div class="in"><h2>Let's work together</h2>
   <div><ul class="arrows"><li>Mandaluyong, Philippines</li><li><a href="tel:+639763339791">0976 333 9791</a></li><li><a href="mailto:faimarcman@gmail.com" style="text-transform:none">faimarcman@gmail.com</a></li><li><a href="https://www.behance.net/faithmanas">behance.net/faithmanas</a></li><li><a href="https://www.tiktok.com/@faithmanas">tiktok.com/@faithmanas</a></li></ul>
-  <a class="send" href="mailto:faimarcman@gmail.com">Send me a message</a></div>
+  <a class="send" href="mailto:faimarcman@gmail.com">Message me</a></div>
 </div></footer>
 
 <dialog id="player" aria-labelledby="name"><div class="bar"><b id="name"></b><a id="tok" target="_blank" rel="noopener" hidden>Hear it on TikTok</a><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button><button type="button" id="close">Close</button></div><video id="clip" controls playsinline></video><img id="pic" alt="" hidden></dialog>
@@ -203,7 +200,7 @@ const more={
 $('more').innerHTML=Object.entries(more).map(([h,l])=>`<div><h3>${h}</h3><ul>${l.map(([t,u])=>`<li><a href="https://www.behance.net/gallery/${u}">${t}</a></li>`).join('')}</ul></div>`).join('');
 
 // Brand logos: [file in media/logos/, name, optional style]. "inv" turns a white logo black, "big" is for square logos.
-const logos=[['deerma','Deerma'],['enchen','Enchen'],['philips','Philips'],['zolele','Zolele'],['haier','Haier'],['joybos','Joybos'],['solohour','Solo Hour'],['orrohome','Orro Home','big'],['bomidi','Bomidi'],['showsee','ShowSee'],['gaifon','Gaifon','big'],['germ','Germ','inv'],['hicon','Hicon'],['hikvision','Hikvision'],['ezviz','Ezviz'],['1hora','1Hora'],['jiekemi','Jiekemi','inv'],['lydsto','Lydsto','big'],['uwant','Uwant']];
+const logos=[['philips','Philips'],['deerma','Deerma'],['joybos','Joybos'],['solohour','Solo Hour'],['haier','Haier'],['hikvision','Hikvision'],['enchen','Enchen']];
 $('logos').innerHTML=logos.map(([f,n,c=''])=>`<div><img class="${c}" src="media/logos/${f}.png" alt="${n}"></div>`).join('')+'<div>.. and many more</div>';
 
 const hero=$('hero'),btn=$('pause'),dlg=$('player'),clip=$('clip'),pic=$('pic'),tok=$('tok');
